@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "Lapista | نظام متابعة عمليات التكسير واستلام اللب",
+  "short_name": "Lapista",
+  "description": "إدارة عمليات التكسير واستلام اللب في خطوط الإنتاج الثلاثة.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "ar",
+  "dir": "rtl",
+  "theme_color": "#10283f",
+  "background_color": "#f5f7fa",
+  "categories": ["business", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/icons/lapista-icon-192-v1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/lapista-icon-512-v1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
